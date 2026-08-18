@@ -1,16 +1,21 @@
-## Hi there 👋
+```markdown
+### Hi, I'm Suraj Kumar Thakur
 
-<!--
-**suraj-thakur-security/suraj-thakur-security** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Cloud Security Student** at Techspire College, Nepal
+☁️ **Learning:** Linux | Python | Networking | AWS Security
+🎯 **Goal:** Remote Cloud Security Engineer serving global SaaS startups
+📍 **Based in :** Nepal | **Serving:** Global
 
-Here are some ideas to get you started:
+### What I'm building
+-  🔧 Linux automation scripts for system administration
+-  🔐 Security tools for cloud environments
+-  📚 Documenting my 3-year journey from student to remote professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Focus
+- Month 1: Linux fundamentals & bash scripting
+- Month 2: Networking & Python basics
+- Year 1 Target: 3 professional Github repos
+
+### Connect
+-  💼 LinkedIn:
+-  🌐 Portfolio: https://github.com/suraj-thakur-security
