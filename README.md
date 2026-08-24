@@ -17,5 +17,4 @@
 - Year 1 Target: 3 professional Github repos
 
 ### Connect
--  💼 LinkedIn:
 -  🌐 Portfolio: https://github.com/suraj-thakur-security
